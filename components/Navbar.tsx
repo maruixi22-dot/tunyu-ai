@@ -21,7 +21,9 @@ export default function Navbar() {
 
           <div className="nav-links">
             <Link href="/" className="nav-link">首页</Link>
+            <Link href="/install" className="nav-link">一键安装</Link>
             <Link href="/openclaw" className="nav-link">OpenClaw</Link>
+            <Link href="/hermes" className="nav-link">Hermes</Link>
             <Link href="/ai-guide" className="nav-link">AI入门</Link>
             <Link href="/about" className="nav-link">关于我们</Link>
           </div>
@@ -42,7 +44,9 @@ export default function Navbar() {
 
       <div className={`nav-mobile ${mobileOpen ? 'open' : ''}`}>
         <Link href="/" onClick={toggleMobile}>首页</Link>
+        <Link href="/install" onClick={toggleMobile}>一键安装</Link>
         <Link href="/openclaw" onClick={toggleMobile}>OpenClaw</Link>
+        <Link href="/hermes" onClick={toggleMobile}>Hermes</Link>
         <Link href="/ai-guide" onClick={toggleMobile}>AI入门</Link>
         <Link href="/about" onClick={toggleMobile}>关于我们</Link>
       </div>

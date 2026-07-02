@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import Card from '@/components/Card';
-import { Zap, Globe, Unlock, Sparkles } from 'lucide-react';
+import { Zap, Globe, Unlock, Sparkles, Usb } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -58,23 +58,119 @@ export default function Home() {
               <div className="label">开源免费</div>
             </div>
           </div>
+
+          {/* 两个产品选择 */}
+          <div className="grid-2" style={{ marginTop: '48px', maxWidth: '800px', margin: '48px auto 0' }}>
+            <Link
+              href="/openclaw"
+              className="card"
+              style={{
+                background: 'var(--surface-card)',
+                border: '1px solid var(--border-default)',
+                borderRadius: 'var(--radius-lg)',
+                padding: '28px',
+                textDecoration: 'none',
+                color: 'inherit',
+                transition: 'all 0.2s',
+                cursor: 'pointer',
+                display: 'block'
+              }}
+            >
+              <div style={{ display: 'flex', alignItems: 'center', gap: '14px', marginBottom: '14px' }}>
+                <div style={{
+                  width: '52px',
+                  height: '52px',
+                  borderRadius: 'var(--radius-md)',
+                  background: 'var(--accent-muted)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center'
+                }}>
+                  <Zap style={{ width: '26px', height: '26px', color: 'var(--accent)' }} />
+                </div>
+                <div>
+                  <div style={{ fontSize: '1.25em', fontWeight: 'bold', marginBottom: '4px' }}>OpenClaw</div>
+                  <div className="text-muted" style={{ fontSize: '0.85em' }}>开源 AI 助手框架</div>
+                </div>
+              </div>
+              <p className="text-muted" style={{ fontSize: '0.85em', lineHeight: '1.6', margin: 0 }}>
+                13000+ 技能插件 · 8+ 国产模型 · 完全开源
+              </p>
+            </Link>
+
+            <Link
+              href="/hermes"
+              className="card"
+              style={{
+                background: 'var(--surface-card)',
+                border: '1px solid var(--border-default)',
+                borderRadius: 'var(--radius-lg)',
+                padding: '28px',
+                textDecoration: 'none',
+                color: 'inherit',
+                transition: 'all 0.2s',
+                cursor: 'pointer',
+                display: 'block'
+              }}
+            >
+              <div style={{ display: 'flex', alignItems: 'center', gap: '14px', marginBottom: '14px' }}>
+                <div style={{
+                  width: '52px',
+                  height: '52px',
+                  borderRadius: 'var(--radius-md)',
+                  background: 'var(--accent-muted)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center'
+                }}>
+                  <Usb style={{ width: '26px', height: '26px', color: 'var(--accent)' }} />
+                </div>
+                <div>
+                  <div style={{ fontSize: '1.25em', fontWeight: 'bold', marginBottom: '4px' }}>Hermes</div>
+                  <div className="text-muted" style={{ fontSize: '0.85em' }}>便携版 AI Agent</div>
+                </div>
+              </div>
+              <p className="text-muted" style={{ fontSize: '0.85em', lineHeight: '1.6', margin: 0 }}>
+                插上U盘即用 · 数据物理隔离 · 跨平台
+              </p>
+            </Link>
+          </div>
         </section>
 
         {/* 核心特性 */}
         <section className="section">
           <div className="container">
             <div style={{ textAlign: 'center', marginBottom: '48px' }}>
-              <span className="overline">核心服务</span>
-              <h2>为什么选择吞玉AI？</h2>
+              <span className="overline">核心产品</span>
+              <h2>选择适合你的AI助手</h2>
             </div>
 
-            <div className="grid-3">
+            <div className="grid-2" style={{ maxWidth: '800px', margin: '0 auto' }}>
               <Card
                 icon={Zap}
                 title="OpenClaw框架"
                 description="开源AI助手框架，13000+技能插件，支持8+国产模型，完全免费开源"
                 href="/openclaw"
               />
+              <Card
+                icon={Usb}
+                title="Hermes便携版"
+                description="插上U盘即用的AI Agent，数据物理隔离，跨平台支持，随身携带"
+                href="/hermes"
+              />
+            </div>
+          </div>
+        </section>
+
+        {/* 其他服务 */}
+        <section className="section">
+          <div className="container">
+            <div style={{ textAlign: 'center', marginBottom: '48px' }}>
+              <span className="overline">更多服务</span>
+              <h2>AI落地赋能</h2>
+            </div>
+
+            <div className="grid-3">
               <Card
                 icon={Globe}
                 title="AI入门指南"

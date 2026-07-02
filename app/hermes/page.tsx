@@ -23,6 +23,7 @@ import {
   Server,
   Database,
   FileCode,
+  MessageCircleQuestion,
 } from 'lucide-react';
 
 export default function HermesPage() {
